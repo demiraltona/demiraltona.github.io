@@ -1,6 +1,6 @@
 # Demir Küçükaydın: Bütün Yazılar (1970–2026)
 
-Demir Küçükaydın’ın 2.687 yazısı, yazıldıkları sırayla. Okumak için: **[demiraltona.github.io](https://demiraltona.github.io)**
+Demir Küçükaydın’ın 2.400 yazısı, yazıldıkları sırayla. Okumak için: **[demiraltona.github.io](https://demiraltona.github.io)**
 
 - [`yazilar/`](yazilar): bütün yazılar yıllara göre, Markdown olarak. Her dosyanın başında başlık, tarih, yayın yeri ve yer aldığı derlemeler yazılıdır.
 - [`docs/`](docs): sitenin kendisi.

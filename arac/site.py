@@ -1,5 +1,5 @@
 import json,re,os,html,shutil,subprocess,collections
-Y=json.load(open('Y.json'));K=json.load(open('K.json'));e=html.escape
+Y=[w for w in json.load(open('Y.json')) if not w['taslak']];K=json.load(open('K.json'));e=html.escape
 n1990=sorted([w for w in Y if w['yy']==1990],key=lambda w:(w['t'][1] or 0,w['t'][2]))
 Y=[w for w in Y if w['yy']<1990]+n1990+[w for w in Y if w['yy']>1990]
 AY='Ocak Şubat Mart Nisan Mayıs Haziran Temmuz Ağustos Eylül Ekim Kasım Aralık'.split()
