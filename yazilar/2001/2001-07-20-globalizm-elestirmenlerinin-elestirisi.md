@@ -1,0 +1,31 @@
+---
+baslik: Globalizm Eleştirmenlerinin Eleştirisi
+yazar: Demir Küçükaydın
+tarih: '2001-07-20'
+kaynak: Yazarın dosyalarından, 20 Temmuz 2001 (dosya tarihine göre)
+cilt: Yıllara Göre Yazılar 5 (2001)
+cilt_doi: 10.5281/zenodo.24442008
+lisans: CC0-1.0
+---
+
+# Globalizm Eleştirmenlerinin Eleştirisi
+
+Bizans ve İslam uygarlıkları çöküş dönemine girdiğinde, Batıdan Frank, Germen ve Anglo-Sakson barbarlar, Doğudan Türk-Moğol barbarlar bu kokuşmuş cesetleri tarihin yolundan söküp atmak için akınlara başladılar. Batı’dan gelen barbar akınları haçlı seferleri adını aldı. Bu haçlı seferleri çoğu kez de, bugünlerde G8 toplantısının yapılacağı ve globalizm eleştirmenlerinin gösteri için yoğunlaştığı, Alplerin Akdenizle buluştuğu noktadaki Cenova’dan yola çıkıyordu.
+
+Tarih boyunca barbarın kılıcı tıkanmış medeniyet ticaret yollarını açmıştır. Aslında tıpkı Türk ve Moğollarınki gibi bir “uluslar göçü”, bir “barbar akını”ndan başka bir şey olmayan Haçlı seferlerinin açtığı Akdeniz ticareti de tıpkı eski Yunan kentleri gibi Venedik ve Ceneviz’in zenginleşmesinin ve eski Yunandaki bilim ve sanatın adeta yeniden doğuşunun yolunu açtı. Ege denizini biraz gezenler her stratejik kayalıkta bir Ceneviz ya da Venedik kalesine rastlar. Bugünkü Galata bile bir zamanlar bir Ceneviz kolonisiydi. Bu kaleler ticaret yollarının güvenliğini sağlıyor ve doğunun lüks mallarının bu mallarla Haçlı Seferleri sırasında tanışan batının zengin sınıflarına doğru akmasını sağlıyordu. Bu ticaret temeli üzerinde kuzeyin korunaklı limanlarında, bu sefer yeni bir bezirgan uygarlığa değil de modern kapitalizme geçiş için bir manivela olabilecek ilk serbest şehirler ve komünler ortaya çıkıyordu. Daha sonra Osmanlı çürüme dönemine girince, dünyada artık uygarlıkları yıkacak barbar kalmadığı ve Uzak Dış Tiçaret yolları İspanyol ve Portekizlilerce önceden açıldığı için, bezirgan uygarlıkların çürümesine uğramamış bu ülkelerden uzak dış ticaret yolundan modern kapitalizme geçiş gerçekleşebiliyordu.
+
+Binlerce yıllık bezirgan uygarlıklar, para ve mal ticaretini adım adım geliştirerek ve uzak dış ticaretin yollarını açarak, kapitalizmin doğuşu için “ılık bir çorba” sağladı. Bu şöyle bir benzetmeyle daha iyi kavranabilir. İlk önceleri, ilk canlının tıpkı bitkiler gibi kendi yiyeceğini kendi üreten bir varlık olması gerektiği (ototrof) düşünülüyordu, çünkü onun yiyebileceği başka canlılar olmayacaktı. Ancak daha sonraki bilimsel keşifler bu varsayımın çok çürük olduğunu göstermiştir. İlk canlı, canlının yapı taşı olan organik moleküllerin çok yoğun olduğu bir “çorba” içinde ancak hetorotrof bir varlık olarak ortaya çıkabilirdi. İlk canlı için, tıpkı canlı ile cansız arasında bir geçiş tipi olan virüsler için canlı hücrenin sağladığı zenginlikte yapı taşları sağlayan bir ortam gerekiyordu. Yani dünya denizleri dünya çapında bir hücrenin stoplazması gibi olmalıydı.
+
+Kapitalizm’in doğuşunu da ototrof teorisine benzer şekilde belli bir ülkeyle açıklama çabaları da benzer sakatlıklar taşır. Tıpkı ilk atmosferdeki metan ve amonyak gazlarının, yıldırım, şimşekler ve yağmurlar aracılığıyla dünya denizlerini organik bileşiklerce zengin ılık bir çorbaya çevirmesi ve kendi benzerini üretebilen moleküllerin ortaya çıkışının koşullarını yaratması gibi, binlerce yıllık bezirgan uygarlıklar, bir yağ lekesi gibi yeryüzünü kaplayarak ve sürekli yeni toplumları para, meta ilişkileri ve sınıf bölünmelerine sokarak dünyayı bir bakıma geniş yeniden üretim yordamının yani kapitalizmin ortaya çıkabileceği bir organik bileşiklerce zengin bir çorbaya döndürdü.
+
+Bu anlamda kapitalizm kendisi globalizmin bir ürünüdür. Kapitalizm, daha doğarken doğu Hint kumpanyaları biçiminde birer uzak dış ticaret girişimi olarak doğmuştur. Tıpkı otortof canlıların, örneğin alglerin ve bitkilerin, bugün canlı var oluşun temelini oluşturmalarına rağmen, gelişimin çok ileri bir aşamasında ortaya çıkabilmeleri gibi, bir iç pazara dayanarak kapitalist gelişim, ancak kapitalizmin teknikte yol açtığı gelişmenin ve kapitalist ilişkilerin yaygınlaşmasının çok ileri bir aşamasında bir olanak olarak ortaya çıkabilmiştir.
+
+Ama canlıların var oluşu ve atmosferde yol açtıkları değişiklik nasıl canlı hayatın bir daha doğuşunun koşullarını ortadan kaldırmışsa, aynı şekilde kapitalizmin ortaya çıkışından sonra dünyadaki gelişmeler de kapitalizme sonradan bir geçişin veya ototrof canlıların ortaya çıkışının, örneğin iç pazarı koruyarak kapitalist gelişme sağlamanın, koşullarını yok eder.
+
+Modern biyoloji canlıları bir ekolojik sistemin bir parçası olarak ele alıp açıklayabiliyor, bu yaklaşımı, bu metodolojik ilkeyi, topluma uygulamadan bugünkü dünya sistemini dolayısıyla çeşitli toplumların kaderini anlamak olanaksızdır. Ne var ki, sol ekonomistler tarihsel bakımdan yitip gitmiş bu olanakları, hâlâ varmış gibi düşünerek sol adına politikalar önermeye devam ediyorlar.
+
+Türkiye’deki globalizm karşıtı sol ekonomistlerin temel metodolojik yanılgısı budur, onlar hâlâ ilk canlıların veya ilk ototrof varlıkların ortaya çıkıp gelişmesinin koşulları varmış gibi öneriler yapıyorlar. O önerilerin bugünkü dünyada fiili olanaksızlığını görmek istemiyorlar ve solculuğu globalizm hayranları karşısında silahsızlandırmakla kalmayıp, dünya ticaretinin ve tekniğin gelişmesinin gerekli kıldığı esnekliklere direnen sınıfların, örneğin Türkiye’de devletin, basit bir manipülasyon aracına dönüşüyorlar. Basit meta üretiminin dayanan bir dünyada uzak dış ticaret yolundan veya korumacı tedbirlerle bir tür otarşi yolundan kapitalist dünyada gelişmenin bir olanağı yoktur.
+
+En başta şunu belirtelim: Globalizm eleştirmenlerinin eleştirisinden söz edilince bunun ancak bir globalizm savunucusundan gelebileceğini düşünenler yanılırlar. Ne var ki bu yanılgının bir temeli de yok değildir, globalizm eleştirmenlerinin soldan bir eleştirisi hemen hemen hiç görülmediğinden, insanlar otomatik olarak globalizm eleştirmenlerinin eleştirisinin ancak bir globalizm taraftarından gelebileceği refleksiyle yazılanları anlıyorlar. Tabii dolayısıyla da hiçbir şeyi anlamıyorlar.
+
+Bugünkü anti-global hareketlere baktığımızda onların kimi özelliklerini belirlemek gerekir. Türkiye’de anti global gösterilere katılanlar sanki kapitalizme de karşıymışlar gibi sanılıyor. Aslında, son gösterilere katılanlar ve onların esasını oluşturanlar büyük ölçüde

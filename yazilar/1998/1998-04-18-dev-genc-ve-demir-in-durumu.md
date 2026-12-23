@@ -1,0 +1,34 @@
+---
+baslik: Dev-Genç ve Demir’in Durumu
+yazar: Demir Küçükaydın
+tarih: '1998-04-18'
+kaynak: 'Tarih ve Demokrasi forumu, 18 Nisan 1998 — Yer aldığı derleme: «Tarih ve Demokrasi Forumuna Yazılar»'
+yayin: Tarih ve Demokrasi forumu
+derlemeler:
+- Tarih ve Demokrasi Forumuna Yazılar
+cilt: Yıllara Göre Yazılar 2 (1998)
+cilt_doi: 10.5281/zenodo.24406233
+lisans: CC0-1.0
+---
+
+# Dev-Genç ve Demir’in Durumu
+
+Bu tamamıyla hayal ürünü bir itham. Ben Dev-Genç içinde tasfiye falan olmadım. 1969 Kongresinde, yani FKF'nin adının DEV-Genç olduğu, Attila Sarp'ın başkan seçildiği kongrede, benim de içinde bulunduğum, Devrimci Öğrenci Birliği'nden arkadaşlar beni de önerdiler ve İstanbul Bölge Yürütme Kurulu'na seçildim.
+
+Bu öyle ahım şahım bir şey de değildi. Çünkü o zamanın geleneği ve anlayışı içinde, yönetim organlarına seçilenler ile gerçek ilişkiler de aynı değildi. Bu, sadece Devlet'e karşı, yönetici bir organ gösterme gereğinden dolayı yapılan zorlama bir işti. Bu organa seçilmemin nedeni de, daha sonra THKO'yu oluşturacak olan, ölenlerden bugün adını anabileceğim Deniz va Cihan'ın da içinde bulunduğu küçük bir arkadaş grubu-çekirdeğin Dev-Genç yönetimini kontrol altında bulundurma planının bir parçasıydı. Çünkü o zamanlar biz, bahar aylarında gerilla savaşını başlatmayı düşünüyorduk. O kış hazırlıkları yapacak, militanları toplayacak, baharda da yeni bir Vietnam yaratmak üzere dağa çıkacaktık. Yani 12 Mart ve sonrasında olanı bir yıl önce yapmayı düşünüyorduk.
+
+Bu bağlamda, İstanbul’dan bir sürü Dev-Genç militanının Filistin'e gidip gerilla savaşı sanatını öğrenmesi için hazırlıklar da yapıyorduk. Ne var ki, evdeki hesap çarşıya uymadı. Gidecek gruplar arasında ayrılıklar çıktı, Deniz tutuklandı vs.. Ben de, o başlangıçtaki plana bağlı olarak Filistin'e gitmeye karar verdim. Deniz, oraya gitmemin bir işe yaramayacağını, Türk ordusunun yakın düzen piyade eğitiminden başka bir şey vermediklerini, gitmememin daha iyi olacağını, ama bu noktadan sonra gitmemi de anladığını söyledi. Cihan da, kalırsam daha yaralı olacağımı söyledi ama kararıma da bir şey demedi. Bunun üzerine, işin hukuki durumu üzerine konuştuk, başıma bir şey gelirse Dev-Genç'in hukuki bakımdan kötü duruma düşmemesi için, Dev-Genç üyeliği ve organlarından istifa etmiş sayılmam gerektiği üzerine konuştuk.
+
+Ben de bundan sonra, tesadüfen bir araya geldiğim birkaç arkadaşla, gerilla savaşı öğrenmek üzere Filistin'e gittim. (12 Mart döneminde, fiilen çok az Dev-Genç yöneticiliği yapmama rağmen, resmen yönetici olmam dolayısıyla, -aslında istifa etmiştim ama kimse bu bürokratik işleri ciddiye almadığından bir işlem olmamış. Dolayısıyla resmen yönetici görünüyordum- mahkum oldum ama af kapsamına girdi. Sadece 5 ay hapis yatmış olduk.)
+
+Ne var ki, orada görüşlerim değişti. Türkiye'de muazzam bir İşçi Sınıfı ve hareketi olduğu, bu işin çok uzun bir mücadeleyi gerektirdiği, üniversite öğrencileri ortamından kurtulmanın şart olduğu gibi görüşler edindim. Dönerken, artık, zaten öteden beri içinde bulunduğum işçi hareketi içinde çalışmak üzere dönüyordum. Yakalandık, yattık çıktık. İstanbul'a gittiğimde, arkadaşlar, kendilerinden artık çok farklı düşünüyor olduğumu bilmelerine rağmen, tekrar Dev-Genç bölge yürütmesinde çalışmamı önerdiler. Ben de, "öğrenci hareketinden bir şey çıkmaz, ben işçilerin arasına gidiyorum gene, zaten formel olarak istifa etmiştim" diyerek, tekrar bir yıl önce de, zaten ilk örgütlenme çalışmalarında başından beri bulunduğum Aliağa Rafineri inşaatına gittim. Orada, 16 Haziran sonrasında, Bütün işçi hareketinin sıkıyönetim terörü altında bulunduğu dönemde, meşhur Aliağa direnişlerini örgütledik, Necmettin Giritlioğlu öldü vs.. Bundan sonra benim zaten Dev-Genç'le bir ilişkim olmadı. Ve ayrıca o zamanı yaşayanlar bilirler, gençlik içinde pek az kişi, üniversitelerin konformist ortamını terk edip işçiler arasında çalışmaya tüm enerji ve zamanını veren bir yola girdiği için, bütün gruplar, bizim farklı görüşlerimizi bilmelerine rağmen, bir bakıma onların alanlarıyla da fazla bir problemimiz olmadığından, bizlere karşı son derece saygılı ve olumlu bir tavır içindeydiler.
+
+12 Mart döneminde de, fabrikalarda çalıştım, işçiler arasında örgütlenme girişimlerinde yer aldım. Daha sonra TSİP'i kuracak ekibe, onları reformist bulduğum için muhalefet ettim ve iste orada bir tür tasfiye yaşadım. Ama bunun Dev-Yol ya da Dev-Genç ile ilgisi yok. TSİP ile ilgili.
+
+Bu tasfiyeden sonra, biz radikal muhalifler olarak, TSİP'i kuracak çizgi ve kadroyu soldan eleştiren "Kıvılcım" adlı bir gazete (1974) çıkardık. Bay demokrat Ecevit, biraz sayın Gökyüzü'nün mantığına benzer bir mantıkla, "yahu biz bir Af kanunu çıkarmaya çalışıyoruz. Bunlar böyle keskin gazete çıkararak bizi zor durumda bırakıyorlar" mantığıyla bizi Devlet Güvenlik Mahkemesi'nde mahkum ettirdi. O sırada bütün sol henüz içerideydi. Dışardaki tek örgütlü ve güçlü grup TSİP'i kuracak olan, TİP içindeki muhalefetten gelen, Sosyalist Parti İçin Teori ve Pratik Birliği dergisi çevresinden gelenlerdi. Bizim içeri girmemiz onların da işine geldi. Böylece soldan eleştiri yok olmuştu. Bu ortamda önce 100 yıl, (36'dan büyük ceza olamadığından dolayısıyla 36 yıl), sonra da ayıp oluyor, 4 sayfalık, 6 sayı çıkabilmiş, topu topu iki ay yayınlanabilmiş bir gazete için bu kadar da ayıp oluyor diyerek 17 yıla mahkum edildik. Ondan sonra 10 yıl hapis, 15 yıldır da sürgün. İşte çeyrek yüzyıl geçmiş. Özetle bizi bir kere de Ecevit tasfiye etti. Yani 74 sonrasındaki Dev-Genç'le de bir ilişkim olmadı. Dolayısıyla hiçbir duygusal nedenim yok.
+
+Eğer bundan, daha sonra THKP-C'yi kuracak olan ekibin, yani bu ekibin adamı olarak Ertuğrul Kürkçü'nün başkan olduğu kongreyi kast ediyorsa. Benim o kongreyle hiçbir ilgim yoktu. Grevlerle meşguldüm. Gitmedim bile. Kaldı ki, o sıralarda, THKP-C'yi oluşturacak arkadaşlarla Kıvılcımlı arasında belli bir yakınlık vardı. Eğer örgütsel ayrılmalar bir soy ağacı gibi düşünülürse, birbirinden son ayrılan iki eğilim, THKP-C ve Doktor'dur. THKP-C'liler pek bunu bilmezler ama, Doktor ile bu grup arasında birleşme yönünde her iki tarafta büyük beklentiler vardı ve Mahirler gelip hastayken Doktor ile görüşmüşler, onlar Doktor'a "senin görüşlerine katılıyoruz ama, çevrendeki insanlar işe yaramaz" diyorlar, Doktor da onlara "Evladım, adamlar gelmiş, onları kovamam ki, gelin siz de birlikte iş yapalım, iş içinde zaten iş yaramazlar ayrılır, dökülür" anlamında şeyler söylemiş. Zaten, ciddi bir Mahir eleştirmeni onun yazılarında da bunu görebilir. Mahir'in o sıralar yazdığı bütün yazılar adeta Doktor'un kitaplarından alınma gibidir. Örneğin Doktor'un "Dolaylı Yedek" falan dediklerine Mahir "Vasıtalı yedek" der vs. vs..
+
+Özetle, eski ya da yeni herhangi bir Dev-Genç içinde Dev-Yol veya Cephe hareketi tarafından hiçbir tasfiye yaşamadım. İlke olarak, acından dolayı böyle diyorsun gibilerden yaklaşımı yanlış bulmama rağmen, olgu düzeyinde de böyle bir şey yok.
+
+ZZIMZA 18.04.1998 15:27

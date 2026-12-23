@@ -1,0 +1,62 @@
+---
+baslik: Şeytanla İşbirliği, Ahlak ve Politika Üzerine
+yazar: Demir Küçükaydın
+tarih: '2003-11-14'
+kaynak: 'Tarihsel Maddecilik ve Sosyalizmin Sorunları forumu, 14 Kasım 2003 — Yer aldığı derleme: «Tarihsel Maddecilik ve Sosyalizmin Sorunları Forumu»'
+yayin: Sosyalizmin Sorunları forumu
+derlemeler:
+- Tarihsel Maddecilik ve Sosyalizmin Sorunları Forumu
+cilt: Yıllara Göre Yazılar 7 (2003)
+cilt_doi: 10.5281/zenodo.24441844
+lisans: CC0-1.0
+---
+
+# Şeytanla İşbirliği, Ahlak ve Politika Üzerine
+
+Sayın Börklüce,
+
+Şu sıralar bitirmem gereken birçok yazı olduğu için size kısaca cevap vermekle yetineceğim.
+
+Benim politika anlayışım "ilkesiz" ya da "pragmatik" değildir. Son derece ahlaki bir yaklaşımım vardır ama bu ahlaki yaklaşım tarih dışı kimi ilkelerden değil, hedefin kendisinden ve somut tarihsel koşulların kendisinden çıkar. Yani öreğin, Lenin'in "Komünizm davasına hizmet eden her şey ahlakidir" ifadesinde olduğu ya da Troçki'nin "Politikam ahlaki ahlakim politiktir" ifadesinde olduğu gibi.
+
+Tabii burada sıradan eleştirmenlerin sıradan itirazı bellidir: "O halde komünizm için insanların işkencesi veya toptan katli veya başka şeyler de ahlakidir sizce. İstemem olmaz olsun."
+
+Bunların anlamadığı, öyle olduğunu iddia etmekle gerçekten öyle olup olmadığının farkını görmek istememeleridir. Onlar tarih ve toplum üstü, örneğin prensip olarak işkenceyi reddetmek gibi ilke koymak isterler. Halbuki, işkencenin ezilen insanların tarihsel inisiyatifini ortadan kaldırdığı, dolayısıyla komünizm davasına hizmet edemeyeceği açısından da karşı çıkılabilir. Dolayısıyla burada tarih ve toplum üstü değil, somut tarihsel deney ve koşulların analizi söz konusu olur. Dolayısıyla, komünizm davasına hizmet ettiği iddiasıyla (Ki bu iddianın kendisi de aslında başka bir egemenliği gizlemenin aracı olabilir. Rusya'da ve diğerlerinde görüldüğü gibi) yapılan her davranışın, gerçekten o davaya hizmet edip etmediği, aslında tarihsel deneyin ve somut koşulların ne olduğuna ilişkin bir tartışma olmak zorundadır. Yani, ahlaki tartışma özünde tarihsel ve toplumsal koşulların değerlendirmesine ilişkin bir politik tartışmadır ve öyle olmalıdır.
+
+Sanırım sizinle buraya kadar bir problem yok. Sadece koşullar ve tarihsel deneyler konusunda farklı yaklaşımlar var ki, bu da bizi Marksizm'in ne onduğu, Marksizm'den anladıklarımız konusunda bir tartışmaya götürür bu da ister istemez, onun tarihi, kavramların içerdikleri konusuna. Yani özünde skolastik düzeyde bir tartışmaya. Yanlış anlaşılmasın, skolastik tartışmayı yanlış bulanlardan değilim. Buraya Marksizm adına yazılanları görünce bu konuda yapılacak çok iş olduğunu siz de görüyorsunuzdur. Lenin'in Devlet ve İhtilal'i aslında skolastik bir eserdir. Ama çok önemlidir de. Unutulmuşları hatırlatma, arkeolojik kazılar bizi daima skolastik bir düzeye sürükler.
+
+Bugün ortada ikili bir görev var. Marksizm diye bilinenlerin yanlışlığı ile mücadele. Ama Marksizm kimseyi ilgilendirmediği için (siz örneğin ilgilisiniz ama istisnasınız) ve yeni kuşaklar da zerrece ilgi göstermediği için çok anlamsız oluyor. Diğer yandan, muazzam tarihsel ve toplumsal alt üstlükler eski ayrım çizgilerini aşmış bulunuyor. Bunları anlamak ve buna uygun yeni strateji ve program gibi sorunlar var. Ama bu da kimseyi ilgilendirmiyor. İnsanlar Ülkelerinin ufkunun ötesinde değiller. (Yani örneğin bence, Troçki ve Stalin ayrılığında Troçki doğru söylüyordu ama, Troçki'nin doğru söylemesi de tarihçe kanıtlanmış olmasına rağmen, onun bu haklılığı bir şey ifade etmiyor. Günümüz dünyasının problematikleri farklı bunları kavrayan yeni tanımlamalar gerekiyor. Elbet bu bağlamda bir tanımlama kendini diyelim ki, Troçki'nin bir devamcısı olarak görecektir ama, bu tıpkı bizlerin Thomas Münzer ya da Börklüce Mustafa gibilerin devamcısı olarak görmemize benzeyecektir. Bizler Kuran ya da incilin hangi yorumunun doğru olduğu noktasından kendimizi tanımlamamıştık. Yarınki sosyalist için de, diyelim Sovyet devletinin sınıf karakteri benzer bir durumda bulunacaktır.)
+
+Tabii buraya kadar, bir sosyalist olarak, sosyalistler arası hangi davranışın doğru olacağı sorunundayız. Öcalan söz konusu olduğunda durum daha da farklıdır. Burada sosyalist hareketin dışında, bir ulusal hareketin, (yoksul tabakalarına dayanmakla ve onların eğilimlerini ifade etmekle birlikte) tavırlarının değerlendirilmesi söz konusudur. Onun yaptıklarını kendi amaçlarım açısından, doğru ya da yanlış olarak tanımlayamam. Onu ancak kendi amaçları açısından doğru ya da yanlış yaptığı bakımından ele alabilirim. Peki onun amaçları nedir? Sorun esas buradadır.
+
+Ben burada tarihsel deneye bakıyorum. Sosyalist olmanın ne sosyalistleri ne de işçi sınıfını ezen ulus, cins, ırk vs.den olmanın körlük ve imtiyazlarından korumuyor. Bu körlük ise, bu özel baskı biçimlerinden çıkan öznelerin sosyalizme kuşkucu yaklaşmalarına olduğu kadar, işçi ya da sosyalistlerin dar görüşlülüğüne dolayısıyla mücadelenin ve kitlelerin tarihsel inisiyatifinin gerilemesine yol açıyor. Dolayısıyla, bu durumu dengelemek için, kendi amaçları açısından sosyalizm gibi bir amacı olmasa da, sosyalizm ancak ezilen milyarlarca insanın eylemi ve tarihsel inisiyatifini ve bu öznelerin dar görüşlülüklerinden kurtulmalarını gerektirdiğinden, bu tür baskıya karşı hareketlerin desteklenmesi, sosyalizm davasına hizmet etmektedir.
+
+Tabii bu hareketleri destekleyeceğiz ama bunların içinde de birçok akımlar var. Sınıfsal farklar bir şekilde hükmünü sürdürür. Bu durumda daha yoksulları ve onların çıkarını savunanı, daha sosyalizanı desteklemek gerekir. Kürt ulusal hareketinde de bu: PKK. Bir kere bu saptamayı yaptıktan sonra, ortada büyük bir değişiklik yoksa, bu gücü sosyolojik bir veri olarak görüp öyle desteklemek durumundasınızdır. Bunun kendi amaçlarına zarar veren politikaları karşısında bile, itirazınızı belirtebilir ama somut çatışmada onu desteklemeye devam edersiniz.
+
+Yani, sosyalist ahlak sorunu aslında, tarihsel deneyler ve o deneylerden çıkarsamalar ve toplumsal koşullar, güçler vs. üzerine bir tartışma sorunudur. "Benim konum neyin ahlaki olduğu değil" diye yazdığımda, bundan benim her türlü ahlaki ilkeyi reddettiğim sonucunu çıkaranlar oluyor. Durumun öyle olmadığı sanırım çok açıktır.
+
+Özetlemek gerekirse, her duruma uygun reçeteler yoktur. Her durum tüm karmaşıklığı içinde somut olarak ele alınıp değerlendirilmelidir.
+
+Sanırım bu temel yaklaşımlar bakımından pek bir problemimiz yok. Son dediğim kısımlarda belki olabilir. Ancak politik düşünen veya en azından öyle olmaya çalışan, buraya yazanların çoğunun kenarından bile geçmediği temel kimi noktalarda problem yok.
+
+Dolayısıyla tartışmayı ahlaki alandan politik alana çekiyorsunuz. Doğrusu da bu. Politik alanda ise, politikayı uygulamaya koyanın kendi gücünü de bir faktör olarak doğru ya da yanlışın ayrımına sokmak gerekir diyorsunuz. Bence de öyle.
+
+Tipik bir örnek Kıvılcımlı'nın MBK'ya mektuplarını söylüyorsunuz. Bunların soyut anlamda bir politik taktik olarak doğru olduğunu ama somut güçsüzlükte zıddına döndüğünü belirtiyorsunuz. Daha somut örnek de Öcalan. Onun yaptığı arkasındaki güçle bir anlama sahiptir diyorsunuz. Benim yazılarımda geliştirdiğim tavrın da Kıvılcımlı'nın tavrından farklı olmadığını. Somut bir güce dayanmadığını, dolayısıyla soyut olarak doğru bile olsalar, somutta zıddına döndüğünü ima ediyorsunuz. Somut olarak neyi kast ettiğinizi anlamadım ama, örneğin HADEP'in organlarına kadınları seçmesi gibi önerilerimi kastettiğiniz kanısına vardım.
+
+Bu sorunun farkındayım. Ancak benim olaya bakışım farklı. Somut bir taktiğin ne olacağının örneği de uzun vadeli bir stratejinin bir parçasıdır. Yani o da bir taktik olabilir. Örneğin Kıvılcımlı'nın MBK'ya mektubu, politikanın nasıl yapılması gerektiğine, esnekliğe bir örnek olarak ele alındığında, sizin bakış açınızdan, yanlış, kendi gücünü hesaba katmayan bir politika olabilir ama uzun vadede bir örnek olarak, sosyalizm davasına hizmet etmektedir. Kıvılcımlı'nın o mektupları olmasaydı belki Öcalan bugünkü kadar esnek bir politikacı olamazdı. Veya ben de ve belki siz de, "Öcalan haindir, Kürtleri satmıştır" diyenler arasında bulunabiliyor olabilirdik.
+
+(Kaldı ki, kısa vadeli olarak da o mektupları yanlış bulmadığımı belirteyim. Etkileri olmuştur. 1) Kıvılcımlı'nın görüşlerini yayma gibi, tıpkı bizlerin mahkeme savunmalarımızı bir kitap olarak yayınlama ve legalite kazanmış bir metin elde etme gibi, bir fonksiyonu olmuştur. 2) Henüz politik bakımdan bakir bir ortama, bilinmeyen sulara bir iskandil atma denemesidir. Toplum öylesine karmaşık süreçlerin alanıdır ki, hiçbir zaman durumun tam bir değerlendirmesine sahip olamayacağımız, daima bilinmeyen, yepyeni bir unsurun var olacağı, bu nedenle denemelerin de bir yerinin olduğu; denemelerin de, iskandillerin de politikada bir yeri olduğu unutulmamalıdır.)
+
+Dediğiniz gibi ben hiçbir somut gücü temsil etmiyorum, kendimden başka. İşin daha ilginci, ortaya attığım kimi görüşlerin (umutsuzluktan hareketle politika, dünya işçi sınıfının bölünmüşlüğü, ulusun politikayla bağının kopartılması, farklı öznelere yaklaşım vs. gibi birçok konuda) hiçbir taraftarı da yoktur. İlgiyle izleyip kendine göre tartışanlar vardır çok az sayıda. Bu durumda nasıl bir politika yapılabilir?
+
+Tabii ben politikayı burada sizden daha geniş olarak anlıyorum. Toplumsal praksis olarak. Yani ideolojik bir mücadele, skolastik felsefi bir metnin tartışılması da bir politika olabilir ve benim bakış açımdan politikadır. Ben her durumda kendime aşağı yukarı şu soruyu sorarak yön bulmaya çalışıyorum: şimdi ne yaparsam, komünizm davasına azami katkıda bulunabilirim. Tabii buna cevap vermek her zaman o kadar kolay değildir. Bazen kısa ve uzun vadeli etkiler arasında büyük gerilimler hatta çatışmalar olur. Dolayısıyla kişinin kendi açısından, olanaklar ve görevler arasında daima optimum bir çözümü araması gerekiyor.
+
+Örneğin bu cevabı yazarken de böyle bir sorunla karşı karşıyayım. Böyle durumlar çok sık ta oluyor. Zamanım ve enerjim sınırlı, bir yerden almadan diğer yere veremem. Sizin bu ahlak üzerine yazınıza cevap verirken kendi amaçlarım açısından acaba ne ölçüde doğru davranıyorum. Size cevap vermeyip, diğer konularda mı yoğunlaşsaydım. Öyle mi daha faydalı olurdum? İşin ilginci bunların yüzde yüz bir cevabı da yoktur. Bu alanlara girince, kuantum fiziğindeki belirsizlik ilkesi geçerli oluyor sanki.
+
+Kaldığımız yere dönersek. Benim için önemli olan. 1) Ezen ulustan bir sosyalist olarak Kürt Ulusal Hareketinin yanında durmak. Onların bence olabilecek "yanlış ve hata"larına rağmen bu tavrı koymak önem taşıyor. Bunun bir örnek olarak, uzun vadeli etkisi olacağı kanısındayım; 2) Çok karmaşık bu durumda, bir sosyalist olarak da, kendi politik hattımın ve hedeflerimi korumak ve bunların bir şekilde yayılmasına çalışmak; 3) Kürt hareketi birçok şeyi el yordamıyla, sezgileriyle yapıyor. Birçok durumda deneme yanılma yöntemiyle yolunu bulabiliyor. Gerek uluslararası işçi sınıfı hareketinin ve diğer öznelerin mücadele deneylerini incelemiş bir insan olarak, gerekse de en azından 30 yıldır Türkiye'de politikayla ilgilenmiş bir insan olarak, kimi tarihsel deneyleri onlara aktararak, bir şekilde onlara yardımcı olmaya çalışmak. (Tabii bunun da riskleri var. Bir anda nasihat veren bir ukala durumuna da düşebilir insan. Kim bilir belki düşmüşümdür de.)
+
+Bu üç tavır hem uzun vadeli hem kısa vadeli olmak zorunda. Yani hem somut olarak Kürt hareketine bir destek olması gerekiyor, yani bir ulusal harekete, hem de, benim sosyalizm amaçlarıma hizmet etmesi gerekiyor. Bu dengeyi bulabilmek gerçekten çok zor. Çünkü ortada bir de dünya tarihinin ortaya çıkardığı çelişkiler var.
+
+Biraz dağınık oldu. Benim politika tanımım da sizden oldukça farklı. Politika somut güçler dengesinde üstünlük sağlamakla sınırlı. Benim için insanlığın emansipasyonuna azami katkıda bulunmak. Bu katkının her zaman iktidar ile yapılacağı kanısında değilim. Bunca yıllık kişisel deneyimim ve ezilenlerin mücadelelerinin tarihi gerçek katkıların çoğu kez yenilenlerce yapıldığını, öyle de katkı yapılabileceğini gösteriyor. Yani sizin anladığınız anlamda politikada (Ki bu anlamda politikayı da iyi bilmek gerektiği kanısındayım. Ve sanırım biraz biliyorum. Ama Hazreti Muhammet'in "Hırsızlığı dahi bir ama yapma" dediği türden yaklaşıyorum.) Gerektiğinde onu da yapıyorum ama o bile benim daha geriş, kökten politika kavrayışım içinde bir yere oturuyor.
+
+Yazıyı burada kesmek zorundayım. Dönemlemeleriniz ve diğer birçok şeye katılmıyorum ama, onlara şimdi girmem olanaksız.

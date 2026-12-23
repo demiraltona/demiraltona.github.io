@@ -1,0 +1,59 @@
+---
+baslik: Nisan 2000 - Newroz’da ve 1 Mayıs’ta Politika
+yazar: Demir Küçükaydın
+tarih: '2000-04-27'
+kaynak: '27 Nisan 2000 — Yer aldığı derleme: «Politik Mücadele ve Bayramların Sosyolojisi»'
+derlemeler:
+- Politik Mücadele ve Bayramların Sosyolojisi
+cilt: Yıllara Göre Yazılar 4 (2000)
+cilt_doi: 10.5281/zenodo.24417893
+lisans: CC0-1.0
+---
+
+# Nisan 2000 - Newroz’da ve 1 Mayıs’ta Politika
+
+Savaşı ve Politikayı büyük düşünürler, bir bilimden öte bir sanat olarak tanımlamışlardır. Böyle tanımlayarak onun sezgiye dayanan, yaratıcı bir yanı olduğuna vurgu yapmış olurlar.
+
+Politika ise her şeyden önce, can alıcı görevi doğru kavramak; bütün güçleri oraya yığmak ve o görev için kendi cephesinde en geniş güçleri oluştururken, karşı tarafı tecrit etmektir. Savaş sanatında bu verili fizik güçlerle yapılır. Elinizin altında ve karşı tarafta ne kadar silah ve insan olduğu hakkında bir bilginiz vardır. Politika’da ise potansiyel güçler vardır, sorun bunları öncelikle gerçek bir güç haline dönüştürmektir. Bu nedenledir ki politika sanatı, savaş sanatından kat be kat zordur ve politika savaş sanatının ustalarına bile bırakılamayacak kadar ciddi bir iştir.
+
+Politika sanatının ne olduğunu ve nasıl yapılacağını Kürt Ulusal hareketi gösteriyor. Politikanın nasıl yapılmayacağını da Türk sosyalistleri. Politikanın nasıl yapılması ve yapılmaması gerektiği konusunda yaşanmış Newroz ve biz bu satırları yazarken planlanmış 1 Mayıs, bu zıtlığı sergileyen ilginç birer örnek oluşturuyor.
+
+Newroz Kürt Ulusal Hareketinin bayramıydı. Ulusal Hareket bu bayramı, Türk toplumuna yönelik bir mesaja çevirdi. Türkiye’nin demokratikleşmesine ilişkin projesini koymakla kalmadı, bu konudaki kararlılığını ve gücünü de gösterdi. Bu gün cumhurbaşkanlığına demokratik özgürlükler konusunda Türkiye’de pek rastlanmayan türden görüşleri açıkça savunan Anayasa Mahkemesi başkanı aday olarak gösterilebiliyorsa, Kürt ulusunun mesajı ve kararlılığının etkisi bunda belirleyicidir.
+
+Kürt Ulusal Hareketinin bu yeni stratejisinin etkileri, özellikle bizzat yeni stratejinin de genişleteceği çatlaklar büyüdükçe ve başta Türk ezilenleri olmak üzere Türklerin büyük bölümü, Kürt Ulusal Hareketinin programından başka çıkış yolu olmadığını gördükçe, ilerde çok daha açık olarak ortaya çıkacaktır. Aslında Kürt Ulusal Hareketi, Türk demokrat ve sosyalistlerinin önüne, tarihleri boyunca karşılaşamayacakları bir fırsatı, altın bir tepsi içinde sunmuş bulunuyor. Yapmaları gereken sadece, bu programa Türk tarafından sahip çıkmak, ve Kürtlerin uzattığı ele Türk tarafından el uzatmak. Bu gün Türklerin hala ezici çoğunluğunu etkisi altında tutan inkarcı ve baskıcı politikaya karşı, sabırla ve bıkmadan karşı çıkarak, Türkiye’de Kürt sorunu çözülmeden hiç bir sorunun çözülemeyeceğini, yakalanması gereken ana halkanın bu olduğunu bıkmadan tekrarlamak ve Kürt ulusal hareketinin sunduğu çözüme, yani demokratik dönüşümler, dillerin ve kültürlerin eşitliği temelinde anayasal vatandaşlık olarak özetlenecek programa, sahip çıkmak olabilir. Ancak böyle bir tavır, Kürt Hareketinin sunduğu olanakları değerlendirip, oluşabilecek bir demokratik muhalefete maya rolü görebilir.
+
+İşte 1 Mayıs bu anlamda, Newroz’da Kürt Ulusal Hareketi’nin verdiği mesaja, programa ezen ulustan bir sahiplenme ve cevap olabilirdi ve olmalıdır. Peki ne yapıyor Türk sosyalistleri? Bakalım.
+
+Duyduğumuza göre, 1 Mayıs için belirlenen tema “küresel saldırıya karşı küresel direniş” imiş. DİSK ve KESK bunu kararlaştırmış. ÖDP de bu karar uyacağını belirlemiş.
+
+Şöyle düşünülebilir. Bu bir işçi bayramıdır, ÖDP de işçi sendikalarının kararına uymaktadır ve bu seçilen tema nedeniyle ÖDP eleştirilemez. Ne var ki, kazın ayağı öyle değil. Bu kararı alan konfederasyonlarda kararı alanlar arasında ÖDP’lilerin etkisi oldukça çok. Yani aslında, bu karar ÖDP’nin politikasını dile getiriyor. Ama ÖDP bunu, sanki kitle örgütlerinin politikasıymış da ona uyuyormuş gibi yapıyor. Bir zamanlar TİP DİSK’i kurmadan önce DİSK TİP’ kurmuştu. Şimdi de ÖDP kitle örgütlerinin eğilimlerine uymadan önce, kitle örgütleri ÖDP’nin eğilimlerine uyuyor. Neyse. Her ne olursa olsun burada önemli olan “küresel saldırıya karşı küresel direniş” temasına ÖDP’den bir itiraz gelmemesi ve bunun memnuniyetle karşılanması. Dolayısıyla eleştiri ÖDP’ye yapılabilir. (Ve diğer sosyalist partilere de. Onların da bu bakımdan ÖDP’den farkı yok. ÖDP’nin politikasına eleştiri yöneltmemizin nedeni, onun Türk sosyalist hareketinin oldukça büyük bir birikimini toplamış olmasıdır.)
+
+İlk bakışta çok sosyalist ve devrimci bir tema, enternasyonalizme uygun, kapitalizme karşı, işçilerden yana. Tam işçi bayramına yakışır bir tema. Ne var ki, gerçek somut ilişkiler açısından baktığımızda, bırakalım enternasyonalizmi bir yana tam anlamıyla enternasyonalist görevden kaçmanın politikasıdır bu. Ezen ulus sosyalistlerinin ezilen ulusun mücadelesine karşı körlüklerinin politikasıdır. Niye böyledir?
+
+Öncelikle, “Küresel saldırıya karşı küresel direniş” hiç bir somut örgütsel ve programatik bir içeriğe sahip değildir. Kupkuru, anlamsız, belki güzel bir söz olma ötesinde değeri olmayan bir paroladır bu.
+
+Türkiye’de Kürtlerin yaşadığı bölgede, daha bir ay önce, yüz binlerce insan bütün zorluklara rağmen mobilize olmuş, Türk ulusuna hitap eden somut bir program sunmuş, Kürdistan adeta bir devrimci ruh hali yaşıyor; Diyarbakır sanki bir devrim dinamosu gibi bir atmosfer içinde; Bir romancının kitap okumasına binlerce insan geliyor. Bu gün Türkiye’nin veya dünyanın hangi ülkesinde bir yazarın roman okumasına binlerce, hem de entellektüeller değil, sıradan insanlar gider. Diyarbakır’a giden herkes, insanların siyasi olgunlaşmışlığından, insanların her fikri tartıştığından, yüzlerce kişinin kültür evlerinde kitap okumalarından söz ediyor. Bunlar sembolik ama çok derin anlamlı olaylardır. Böylesine müthiş olaylar oluyor bu ülkenin bir tarafında. Kitlesel bir politik aktivite yaşanıyor. Dünyanın en büyük ve etkili gerilla örgütlerinden biri, barış stratejisine geçiyor. Bu Kürt yığınlarından destek bulup onların önünü açıyor. Ve Türkiye’nin batısındaki sosyalistler, bütün bunlara gözlerini kapayıp, Kürdistan’ın Newroz’unun çağrısına Batı’nın 1 Mayısıyla cevap verecek yerde, sanki bütün bu gelişmeler, Merih’te ya da dünyanın öbür ucunda oluyormuş gibi, küresel saldırı ve savunma gibi temalarla küresel önemde bir körlük ve kaçış sergiliyor.
+
+Ama bu sadece körlük ve kaçış değil, fiili sonuçlarıyla, Kürt Ulusal hareketine karşı bir konumdur ve karşı güçleri güçlendirmektedir. Nasıl mı? Genelkurmayın, yaptığını, Medya’nın yaptığını soldan yaparak. Kürt Ulusal hareketini ve onun projesini gözlerden ve gündemden uzak tutmaktadırlar küresellik diye bir sorunu öne çıkararak. Bu en can alıcı, en önemli sorunu, sosyalistlerin ve işçilerin en önemli gününün konusu yapmadığı için en büyük yanlışı yapmaktadırlar. Ama bunu, soldan, keskin görünerek, enternasyonalist görünerek yapmaktadırlar. Savaş özünde bir gündem savaşıdır ve Türk sosyalistleri en önemli sorunu gündemden uzaklaştırarak karşı tarafa hizmet etmektedirler.
+
+Bir ülkede ezilen bir ulus ayaklanmış ise, ezen ulus sosyalistinin görevi her şeyden önce ezilen ulusun mücadelesine destek vermektir. Enternasyonalizm böyle olur yoksa bu görevden kaçmayı sağlayan küreselleşmeye karşı sakızlarla değil.
+
+Bu gün Türkiye, tarihinin hiç bir döneminde olmadığı türden bir demokratikleşme olanağı yakalamış bulunuyor. Türkiye’de uzun yıllar en gerici partilerin oy deposu olmuş bölgeler bir politik uyanış ve devrimci kabarış içinde bulunuyor. Bu hareket, kendi sorunlarına kapanmayı da aşarak tüm Türklerin önüne de bir demokratikleşme projesi koyuyor . Batının şehirlerinin emekçileri ile birleştiği an bu güç ve proje, Türkiye’nin bütün keyfilik ve Asyalılıktan kurtuluşunun yolu açılabilecekken. Bunu yapmakla görevli olması gereken sosyalistler, somut politikaya gözlerini kapayıp, küreselleşme gevişi getiriyorlar. Bu bir intihar politikasıdır.
+
+Bu “küresel saldırıya karşı küresel direniş” teması, sadece gerçek canlı harekete gözlerini kapadığı için değil; sadece Türkiye’nin en önemli sorununu gündemden ve gözlerden uzak tuttuğu için değil; sadece Newroz’un çağrısına cevap vermediği için değil; sadece, ezen ulusun sosyalistlerinin ezilen ulusun çağrısı ve feryatları karşısındaki kahredici sağırlığının ifadesi olduğu için değil, bizzat sosyalizmin kendi mantığı içinde de yanlıştır.
+
+Her şeyden önce, işçiler işçilerin sorunlarına yönelirlerse bunun kendisi ve varacağı yer reformizm ve sendikalizmden başka bir şey olmayacağı için yanlıştır. Bu tema, esas olarak işçilere yönelik düşünülmüş bulunuyor. Sosyalistlerin görevi, işçilerin dikkatini diğer toplumsal güçlere, ve tüm toplumu değiştirecek hedeflere çekmek olmalıdır. Bu ise, bu günün Türkiye’sinde Kürt sorununu gündemin başı yapmakla olur. Sosyalist partilerin hep işçilerin sorunlarını ortaya sunduklarını görüyoruz. Bu sosyalizmin kendi açısından, sosyalist değil, sendikalist bir politikadır. Türk sosyalistlerinin son yıllarda çok sosyalist ve işçici kesilmesi, gerçek sorundan kaçışın örtüsü, egemen ulus körlüğü olduğu kadar eski radikal pozisyonlardan sendikalist bir pozisyona doğru bir kayışın da ifadesidir.
+
+“Küresel saldırıya karşı küresel direniş” somut bir hedeften ziyade bir temadır. Toplantıların, festivallerin bir teması olabilir. Bu anlaşılabilir. Ama 1 Mayıs, gerçekte bir bayram değil, Newroz gibi temel siyasi slogan ve hedeflerin duyurulması gereken politik bir eylemdir ve öyle olmalıdır. Ama öyle bir gösterinin de teması değil, somut hedefi olması gerekir. Küreselleşme sorunu çerçevesinde kalsak ne olabilir böyle bir somut hedef?
+
+Bu hedef, küreselleşme karşısında ancak, ulusun kişinin bir inanç ve vicdan sorunu olması olabilir. Yani ulusal sınır ve devletlerin ilgası. Eğer dünya çapındaki sorunlar için politika yapılacaksa, böyle somut bir program olmalıdır. Böyle bir program, küreselleşmeye karşı en doğru küresel cevap olur. İnsanlığın önüne yepyeni bir ufuk açar. Bu günkü apartheit sisteminin temellerini sorgular.
+
+Ama sadece bununla da kalmaz, Türkiye’nin somut politikası açısından, Kürt Ulusal Hareketine, hem destek vermiş hem de bağımsızlığın korumuş olur. Destek verir, çünkü, Kürt ulusal hareketi, ulusal devletin verili biçimine karşı, Türklerin ve bölgedeki diğer ulusların hepsini kapsayacak yeni bir ulus tanımı ve biçim öneriyor; yani kültürü ve dili, ulusun tanımında politik alanın dışına atalım diyor. Buna karşılık sosyalistler, gelin nasıl tanımlanırsa tanımlansın, ulusun kendisini politik olanın dışına atalım diyebilirler. Bu hem en önemli sorunu, ulusal sorunu gündemin başına aldığı için, hem de daha kökten ve kapsamlı bir çözüm önerdiği için hem Kürtlerin mücadelesini destekler hem de kendi programını ve bağımsızlığını korumayı da sağlar. Tıpkı, reformların devrimci mücadelenin yan ürünü olması gibi. Böyle bir koyuş, Kürt sorununu ve programını gündemden uzaklaştırmaz, aksine gündeme de koymuş olur ve onun projesinin gerçekleşme olasılığını da yükseltir.
+
+Türk sosyalistleri, ulusal sorun konusunda ne ezilen ulusun projesini ve mücadelesini destekliyorlar, ne de kendilerinin ayrı bir sosyalist projeleri var. Bir tek projeleri var: Kürt sorununu, ulusal sorunu gündemin baş sorunu olmaktan çıkarmak. Böylece Tarihin kendilerine sunduğu fırsatları ellerinin tersiyle itiyor ve intihar ediyorlar. Sadece kendilerini yok etseler mesele değil, ama başta Kürtler ve emekçiler olmak üzere, ezilen insanlara kötülük ediyorlar.
+
+Türk egemenleri, ezilenlerden gelen her girişimi ezme refleksiyle hareket ettiklerinden, bu 1 Mayısa da bir çık yerde saldırılar düzenleyebilirler. Bu saldırılar karşısındaki haklılık, sosyalistlerin Kürt hareketi karşısındaki haksızlığı gerçeğini örtmemelidir. 1 Mayıs Newroz’un çağrısına kulaklarını tıkıyor.
+
+27 Nisan 2000 Perşembe
+
+(Özgür Politika’da yayınlandı)

@@ -1,0 +1,112 @@
+---
+baslik: Devrimci Marksistlerin Bugünkü Görevleri
+yazar: Demir Küçükaydın
+tarih: '1980-11-25'
+kaynak: 'Türkiye [Niğde Cezaevi], 25 Kasım 1980; Yol, sayı 12-13, Mayıs 1981 — imza: Kamil Doğan'
+yayin: Yol – Der Weg
+cilt: 1980–1984 Yılları Yazıları · 1980’li Yıllar, Cilt 1
+cilt_doi: 10.5281/zenodo.24355089
+lisans: CC0-1.0
+---
+
+# Devrimci Marksistlerin Bugünkü Görevleri
+
+\[Elimizdeki kopyada yazının altında yanlışlıkla «25.11.1981» yazılıdır; yazı, «Cuntanın 1 Nolu Bildirisi» ile aynı gün, 25 Kasım 1980’de yazılmıştır. Metin bozuk bir OCR kopyasından düzeltilmiştir; okunamayan yerler köşeli ayraç içinde belirtildi. Bu yazı kitabın 1.1 sürümüne eklenmiştir.\]
+
+Çağımızda dünyanın politik durumu, “Esas olarak proletarya önderliğinin tarihsel bunalımıyla belirlenmektedir.”
+
+“Tarihsel koşulların sosyalizm için henüz ‘olgunlaşmadığına’ ilişkin lafazanlıklar ya cehaletin ürünü ya da bilinçli bir aldatmacadır. Proleter devrim için gerekli nesnel ön koşullar sadece olgunlaşmakla kalmayıp, neredeyse çürümeye yüz tutmuştur. Önümüzdeki tarihsel dönemde sosyalist devrimin gerçekleşmemesi halinde bütün insanlık kültürü bir yıkım tehdidi altındadır. Şimdi artık her şey proletaryaya, yani esas olarak proletaryanın devrimci öncüsüne bağlıdır. İnsanlığın tarihsel bunalımı, devrimci önderliğin bunalımına indirgenmiştir.”
+
+IV. Enternasyonal’in “Geçiş Programı”ndan aktardığımız bu satırlar, biz devrimci Marksistlerin görevleri belirlenirken başlıca hareket noktamızı oluşturmaktadır.
+
+Bu tarihsel koşullarda, devrimci Marksistlerin temel görevi: proletaryanın devrimci tarihsel görevini yapmasını engelleyen önderlik bunalımını yenmesini sağlamak, proletaryanın kitlesel Dünya Partisini, \[okunamadı: «derselim»\] ve en devrimci teorinin temelinde örgütlemektir.
+
+Bu genel evrensel görev çerçevesinde, dünya proletaryasının bir bölüğü olarak, kendi asli sorumluluk alanımızda -yani Türkiye’de- proletaryayı devrimci bir önderlik etrafında örgütleyerek, evrensel görevin başarılmasına azami katkıda bulunma, bize düşen bir görevdir.
+
+Bu görevi bugün için şöyle somutlayabiliriz: IV. Enternasyonal’in güçlü ve önderlik yeteneğine sahip bir seksiyonunu (şubesini) Türkiye’de örgütlemek…
+
+Peki, bu işi nasıl başaracağız? Bu işi başarmak için içinde bulunduğumuz koşullar nelerdir? Hangi ana halkayı yakalamalıyız?
+
+Gerçekten devrimci bir parti örgütleme konusundaki Bolşevik deneyi, bizi birçok hataları işlemekten, Amerika’yı yeniden keşfetmekten koruyacak, bugün bile hâlâ geçerliğini ve zenginliğini koruyan zengin derslerle doludur.
+
+O Halde, Bolşeviklerin devrimci bir proletarya partisi oluşturma yolundaki tecrübesini incelemek, bundan dersler çıkarmak, bu sonuçları hazmetmek gerekmektedir.
+
+Bolşevik tecrübesinden çıkarılabilecek en önemli ders nedir? Bu dersi şöyle bir önerme halinde özetleyebiliriz: Program ve taktiklerde birlik olmadan örgüt birliği aranamaz, kurulamaz.
+
+Program ve taktiklerden ne anlıyoruz?
+
+Sırf, IV. Enternasyonal’in temel programatik metinlerini kabul etmek yetmez. Onlar bizim yolumuzun genel hattını çizer, yolumuzu aydınlatan bir ışıktır. Ama onlar, her somut durumun kendi özgül çelişkilerini bize sunmazlar. Zaten kimse de böyle olduğunu iddia etmemiştir. Bizzat Troçki şöyle demektedir: “Program sadece bir ilk yaklaşımdır. \[Burada kastedilen program: Geçiş Programı’dır.\] Önümüzdeki dönemde uluslararası konferansa sunulması açısından fazlaca geneldir. Dünyadaki gelişmelerin genel eğilimini ifade eder. Sömürge ve yarı sömürgelere ayrılmış kısa bir bölüm var, faşist ülkelere ayrılmış bir bölüm, Sovyetler Birliği’ne ayrılmış bir bölüm ve diğerleri var. Dünya daki durumun genel özelliklerinin ortak olduğu açıktır, çünkü bunların tümü emperyalist ekonominin basıncı altındadır. *Ama her ülkenin kendine özgü koşulları vardır ve gerçek, yaşayan politika her ülkedeki ve hatta ülkenin her bir parçasındaki bu özel koşullarla başlamalıdır* (…)” (L. Troçki, «Programın Tamamlanması ve Kullanımı», 7 Haziran 1938)
+
+Demek ki, Dünya Partisi’nin genel programatik belgeleri ışığında, kendi savaş alanımızın, kendi ülkemizin tarihini, ekonomisini, o ekonomi temeli üzerinde yükselen sınıfları, sınıfların konumlarını, karakterlerini, proletaryanın ülkemize has devrimci tarihsel görevlerini, partilerin sınıf karakterlerini, üst yapısını kendine özgü orijinallikleri içinde incelememiz; bu genel teorik çalışmaların ışığında somut bir program oluşturmamız, somut taktikler belirlememiz gerekiyor. Bu problemler açıklığa kavuşturulmadan, bu noktalarda anlaşıp kesin ayırıcı sınırları çizmeden bir örgüt birliğinden söz edilemez.
+
+Troçki’nin ve IV. Enternasyonal’in genel teorik önerilerini kabul etmek, onlardan ülkemize ilişkin olarak benzer sonuçlar çıkarılmasını garantilemez.
+
+Bu ampirik olarak da görülebilir. Bugün Türkiye’de IV. Enternasyonal’in teorik görüşlerini prensip olarak kabul eden birçok “Troçkist” grup ya da eğilim var. Ama bunların Türkiye ekonomisi, sınıfları, sınıfların karakterleri, partilerin sınıf nitelikleri, politikaları vs. hakkındaki değerlendirmeleri birbirinden dağlar kadar farklıdır. Tabii bunlara bağlı olarak söz konusu tahlillerden çıkarılan sonuçlar acil görevler, taktikler de değişmektedir.
+
+Bütün bu sorunlarda bir birlik sağlamadan yapılacak birleşme teşebbüsleri dağılmaya mahkûmdur. Çünkü sorunlara yaklaşımlar daha en temel konularda ayrı olacaktır. Bir tarafın alınmasını sağlayacak bir karar diğerine bir dayatma, diğerinin inisyatifi öbürüne disiplini sarsıcı anarşistçe bir davranış gibi gelecektir. Disiplin ancak ortak anlayıştan kaynaklandığı takdirde inisiyatifi geliştirir. Bu noktaya Troçki de parmak basıyor: “(…) Disiplinimizin çok katı olması gerektiğini söyleyebiliriz. Mutlak bir disiplin gereklidir ama, bu, ortak anlayıştan gelmelidir. Bu olmadan dayatılan disiplin boyunduruktur. Eğer kavrayıştan geliyorsa kişiliğin bir ifadesidir ama aksi takdirde bir boyunduruktur. Disiplin ortak kavrayıştan geldiği zaman benim özgür kişiliğimin bir ifadesidir. Kişisel irade ile parti arasında karşıtlık yoktur, çünkü ben kendi özgür irademle katılmış oluyorum. Bu aynı zamanda bu programın temelidir de ve bu programın sağlam bir politik ve moral temele oturması ancak bizim onu çok iyi kavramamızla mümkündür.” (a.g.y.)
+
+Bugün Türkiye’deki “Troçkistler” arasındaki derin ayrılıkların varlığı bir olgudur. Ve bu ayrılıkların çoğu aynı parti içinde birleşmeyi engelleyecek kadar derin ayrılıklardır. Bu ayrılıkların üzeri örtülemez. Zaten örtmeye kalkanlara da metelik vermez. Genel ve temel sorunlardan kaçılamaz. Yukarıda sayılanlar ise en temel en genel sorunlardır. Eğer biz, ülkemizin ekonomik yapısı, sınıfları, sınıfların karakteri, partiler, vs. gibi konularda aynı değerlendirmelere sahip değilsek, bu en temel sorunlarda ayrılıklarımız var demektir. Ve programda birlik sağlanmadan da, örgüt birliği gündeme getirilemez.
+
+Elbet sorun herkesin birleşmesi değildir. Birleşmenin, aynı görüşlere ulaşmanın kendisi başlı başına bir amaç değildir. Bu mümkün olmadığı gibi gerekli de değildir. Ama sorun, sadece, en azından birleşebilecek olanların herhangi bir aynı görüşe ulaşması da değildir. Sorun en doğru tahlillerde birleşmektir.
+
+Peki, en doğru tahlillere nasıl ulaşabiliriz? Devrimci Marksizmin uluslararası teorisi bize bunun için gerekli kavramsal araçları sağlar. Bu kavramsal araçlarla kendi alanımıza has olgular yığınını incelemek bizim görevimizdir.
+
+Peki, bu alanda yapılmış hiçbir iş yok mudur? Herşeye sıfırdan başlamak durumunda mıyız? Bu soruya, bazı “Troçkist” eğilimler “evet, sıfırdan başlamak zorundayız” diye cevap veriyorlar. Tarihi ve takvimi kendileriyle başlatıyorlar. Biz bu kanıda değiliz. Bizler önceden bir teorik birikimin var olduğunu düşünüyoruz. Bu teorik birikimin yok sayılarak aşılamayacağını, böyle yapılmaya kalkıldığı takdirde, o yok sayılan ve inkâr edilen geçmişin birikimden de daha gerilere düşüleceğini düşünüyoruz. Bu birikimi inkâr eğiliminin de, bizzat bizim küçük burjuva toplum yapımızın bir hastalığının tezahürü olduğuna inanıyoruz.
+
+Sorunu şöyle koyalım. Devrimci Marksist teori ve pratiğin benimsenebilmesi, devrimci hareketin yüksek bir gelişmişlik düzeyini varsayar. Eğer o ülkenin devrimci hareketi, kendi bağımsız organik gelişimiyle Devrimci Marksizmin teori ve pratiğine yankı verecek bir düzeye varmamışsa, Devrimci Marksizmi ülkenin devrimci hareketine aşılama yolundaki tüm çabalar sonuçsuz kalır. Ama eğer çabalar bir yankı buluyorsa, bizzat bu yankı dahi, bir birikimin varlığının en esaslı kanıtlarından biridir.
+
+Bir ahlat ağacına hurma aşılamaya kalkarsanız bir sonuç alamazsınız. Çünkü onların arasında gelişim aşamaları bakımından büyük başkalıklar vardır. Ama ahlata bir elma aşılarsanız muhtemelen iyi bir sonuç alırsınız. Çünkü onlar aynı gelişim aşamasına has bitkilerdir. Toplumların hayatında da böyledir. Eğer o toplumun gelişimi, gelişmiş fikirleri veya araçları benimseyecek, onlara ihtiyaç duyacak bir aşamaya ulaşmamışsa, gelişmiş fikirler suni eklentiler olmaktan kurtulamayacaktır. Türkiye’de Devrimci Marksizmin yakın zamanlara kadarki durumu aşağı yukarı böyle olmuştur. Şimdiye kadar Devrimci Marksist teoriyi benimseyenler bu sonuçlara, Türkiye Devrimci Hareketi’nin kendi sorunlarından hareketle, adeta Devrimci Marksizmi yeniden keşfedercesine o doğum sancılarını etinde kemiğinde hissederek değil, yani Türkiye devrimci hareketinin organik bir gelişimi sonunda değil Batı Dünyası ile olan sıkı entelektüel ve teorik alışverişleri aracılığıyla ulaşmışlardır. Bu elbet bir kınama vesilesi değildir. Ama bir olgudur. İkinci tür gelişimi ise son yıllarda yeni yeni görüyoruz. Birçok devrimci hareketlerden devrimciler, Troçkistlerin propagandasından ve birbirlerinden bağımsız ve habersizce adeta Devrimci Marksizmi yeniden keşfediyorlar, yeniden yaratıyorlar. Sonra bir de bakıyorlar, keşfettiklerini sandıkları şeyler, Devrimci Marksistlerce onlarca yıldır savunuluyor…
+
+Sonuç olarak, diyebiliriz ki, bugünkü Türkiye’de Devrimci Marksistlerin en acil görevi, uluslararası teorik kazançları Türkiye’nin özgül koşullarına uygulayarak gerçekten devrimci bir proletarya partisinin dayanması gereken programatik temelleri oluşturmaktır.
+
+Hemen anlaşılacağı gibi, bu teorik bir görevdir, teorik pratiğe ilişkin bir görevdir. Görevimizi yalnız bununla sınırlamak yanlış olur. Hareketimizin teorisyenlerinin enerjilerinin büyük bir bölümünü yine de bu görev almalıdır. Çünkü bu görev başarılmadıkça bir adım ileri gidilemez. Bütün başarılar geçici başarılar olarak kalır. Başarıların ardından daha büyük dağılış ve çözülüşler gelir. Türkiye devrimci hareketinin son 20 ve önceki 60 yıllık tecrübelerinden de çıkarılabilecek en önemli ders budur. Taşı ne kadar uzağa atmayı düşünüyorsak sapanı o kadar germeliyiz.
+
+Bu saydığımız görevler, Türkiye’deki Devrimci Marksist hareketin, sübjektif gelişiminin ortaya çıkardığı görevlerdir. Ama bir de, objektif koşulların önümüze koyduğu görevler vardır. Nedir bu görevler? Buna geçmeden önce, objektif koşullar nelerdir, sorusuna bir cevap verelim.
+
+Biz bugün öylesine güçsüz ve cılızız ki, bizim dışımızda her şey bizim karşımızda bir objektif koşul durumundadır. Sadece, toplumsal gelişimin ortaya çıkardığı sosyoekonomik koşullar değildir bizim için objektif koşullar. İşçi sınıfının örgüt ve bilinç düzeyi devrimcilerin örgüt ve bilinç düzeyleri gibi tarihsel bakımdan sübjektif olan bu koşullar da bize göre objektif koşullardır. Tarihsel bakımdan öznel olan bu etkenleri de tahlil ederek, kendi nesnel görevlerimizi de ayrı ayrı belirlemeliyiz.
+
+Sorunu önce, bize göre objektif olan, genel devrimci hareketin sübjektif gelişimi açısından ele alalım.
+
+Marx, hiçbir toplumun kendi olanaklarını tüketmeksizin yok olmaz diyordu. Bu devrimcilerin öznel iradeleri ile onu bertaraf edemeyeceklerini gösterir. Genel olarak toplumun üretici güçlerinin gelişimi seviyesiyle ilgili olan bu önerme, bizim için objektif bir koşul durumunda olan devrimci hareketin gelişimine de uygulanabilir. Herhangibir ülkedeki devrimci hareket kendi olanaklarını tüketmedikçe, onun olumlulukları olumsuzluğa dönmedikçe, Bilimsel Sosyalist teorinin önceki devrimci -ama bilimsel olmayan bir teoriye dayanan- hareketleri yenmesi mümkün olamaz. Tıpkı, gelişim olanaklarını yitirmemiş bir toplumun öznel irade ile yıkılamayacağı gibi. Zaten şimdiye kadar, genel devrimci hareket henüz kendi olanaklarını tüketmediği içindir ki, Devrimci Marksist teorinin propagandası, tüm iradi çabalar pek bir sonuç vermemiştir.
+
+Ama şimdi yeni bir aşamaya girmiş bulunuyoruz. Genel devrimci hareketin kendisi \[okunamadı\] olumlu gelişimini tamamladı, bir bunalıma giriyor. Nasıl toplum devrimci bir buhran dönemine girdiğinde, kendi olanaklarını tükettiğinde bunalım bazı semptomlarla (politik buhranlar, sınıf mücadelelerinin keskinleşmesi, politik kutuplarda toplaşmalar vs.) gerçekleşirse, benzer bir durum, devrimci harekette de söz konusudur. Elbet devrimci hareketin bunalımının semptomları (belirtileri) niteliği gereği daha farklıdır. Teoriye verilen önemin artması, teorik arayışlara yönelme, hatta çıkış yolu bulamayıp mücadeleyi terk edenlerin yılgınlığa düşenlerin çoğalması vs. gibi olgular genel devrimci hareketin bunalımının en belirgin kanıtlarıdır.
+
+Kapitalizm, nasıl emperyalizm aşamasında kendi çürüme, bunalımlar ve devrimler çağına girdiyse, Türkiye’nin devrimci hareketi de kendi “emperyalizm” aşamasına, bunalımlar çağına girdi diyebiliriz. Zamane alametleri belirdi. Yukarıda sıralananların yanı sıra, bu alametlerin en önemlilerinden biri, değişik hareketlerden birçok devrimcinin Troçkistlerin polemiklerinin baskısı altında bile olmadan, birbirlerinden bağımsızca, başka başka yollardan Devrimci Marksizme ulaşmalarıdır.
+
+Türkiye’deki Devrimci Marksistlerin Türkiye devrimcileri arasında Troçki’nin tartışma gündemine geleceği yolundaki beklentileri bir bakıma Marx-Engels’in 19. yüzyıl boyunca daima bir devrim beklemelerine benzetilebilir. Lenin’in dediği gibi, bu yanılgılar soylu yanılgılardır.
+
+Her toplumsal bunalım, her devrimci durum, eğer tarihsel görevlerini yapacak bir devrimci sınıf yoksa, devrimci sınıfı örgütleyecek bir parti yoksa devrimle sonuçlanmaz. O zaman toplumda kokuşma ve çürüme başlar.
+
+Aynı şey, başka bir düzeyde devrimci hareketin içinde bulunduğu bunalımında da olabilir. Eğer bir ülkedeki devrimci hareket olanaklarını tüketmesinin bir ifadesi olan bir bunalıma girmişse ve ortada -tıpkı toplumsal bunalımlardaki devrimci bir sınıf gibi- bilimsel devrimci teoriyi hazmetmiş tecrübeli, devrimci hareketin bunalımının nedenlerini ve çıkış yollarını gösterecek, devrimcileri bu yollar etrafında örgütleyecek propaganda grupları ya da örgütleri yoksa, yeni bir aşamanın yerini devrimci hareketin kokuşması, çürümesi alır.
+
+Demek ki, bugün bizlerin görevi, devrimci hareketin bunalımı karşısındaki görevimiz, toplumsal bir bunalımda devrimci sınıfın ve partinin görevlerine benzer. Bu çerçevede, Troçki’nin ve IV. Enternasyonal’in bütün temel eserlerinin yayınlanması, uluslararası ve ulusal ölçüde devrimci hareketin tarihinin aydınlığa kavuşturulması, çok etkili olan Stalinizm ile ideolojik savaş başlıca görevlerimizdendir. Ama bunlarla sınırlı kalınamaz. Pratikte öncü ve örnek davranışlarımızla, politik duruma ilişkin somut önerilerimizle, ısrarlı polemiklerimizle desteklemeliyiz bu propaganda çalışmasını. Türkiye’deki devrimci hareketin koşullarında davranışın teoriden çok daha büyük önemi vardır. Bizim en büyük düşmanımız, bizler hakkında Stalinist literatürde yıllardır yığılan iftiralara dayanan ön yargılardır. Bu ön yargıları yıkmak için, tıpkı 1960-70 arasında, komünistlerin, gerici sınıflarca ezilen kitlelere işlenmiş komünizm üzerine ön yargılarla savaşırken izledikleri yöntemleri izlemeliyiz.
+
+Şunu unutmayalım, birçok devrimci spontane olarak, Devrimci Marksistlerin görüşlerine yatkındır. Türkiye’de merkezciliğin bu derece güçlü olmasının nedenlerinden biri de reformizme duyulan tepkinin bilimsel bir temele oturmamış ifadesi olmasıdır. Adını koymadığımız takdirde, birçok devrimci bizlerin programını ve taktiklerini benimsemeye hazırdır, ama adını koydunuz mu, ön yargıları dolayısıyla küfretmeye başlar. Bu Ekim Devrimi sırasında, dünyanın ilk büyük proleter devrimini yapan işçilerin komünistlere küfretmelerine, düşman olmalarına benzer. Onlar komünistlere küfrederken Bolşeviklere oy veriyorlardı. Onların bize sekterce yaklaşmalarını biraz da böyle değerlendirmeliyiz.
+
+Türkiye’deki proletarya hareketinin bugünkü koşulları önümüze ne gibi görevler koymaktadır? Devrimci hareketin koşulları ile işçi hareketinin koşullarını birbirinden ayırmak yanlış gibi görülebilir, ama gerçeklik böyledir. İşçi hareketiyle devrimci hareket özdeş değildir. Her zaman her ülkede aşağı yukarı işçi hareketi ile devrimci hareketin birbirinden ayrı olduğu, birbirinden bağımsız olarak geliştiği bir dönem olmuştur.
+
+12 Eylül bonapartist diktatörlüğü, bugün işçi sınıfının en ileri kesimlerinin sendikalarını dağıtmış onların hukuki ve bürokratik varlıklarına son vermiştir. Ama bu dağılış, işçiler arasında bürokratik aygıtlar ötesinde, gerçekte işçiler arasında var olan birliğin dağılmasıyla özdeş değildir. İşçilerin birliği bugün yine vardır. Zaten bu birlik yok edilemediği içindir ki, 12 Eylül rejimi, fiilen var olan bu birliği kendi denetimi altına alabilmek için, sistemli bir politikayla ve tepeden dayatmalarla, Türk-İş’in yarı korporatist sendika aygıtını gerçekte var olan bu birliğin başına oturtmaya çalışmaktadır.
+
+İşçilerin gerçekte var olan birliğinin tepesine oturtulmaya çalışılan bu takma kellenin görevi, işçileri sermayenin saldırıları karşısında savunmak değil, aksine işçilerin kendilerini savunabilecek aygıtlar oluşturmalarını engellemektir. Bu çok önemli bir çelişkidir. İşçilerin, sermayenin saldırılarına karşı savunmalarını, yani grevlerini, direnişlerini örgütlemek; bunun için de sendikalar içinde yarı korporatist sendika bürokrasisine karşı mücadele etmek, bu mücadelenin başını çekmek en acil görevlerimizdendir. Paradoksal görünebilir ama, DİSK’in reformist sendika bürokrasisine karşı mücadeleden birçok bakımlardan çok daha kolay olacaktır bu mücadele.
+
+Bu mücadele başarıya ulaştığı ölçüde, sermayenin saldırılarına karşı işçilerin direnişleri başladığı ölçüde bugün pek ortalıkta görünmeyen faşist çeteler tekrar piyasaya çıkarılacaktır. Bu nedenle böyle bir mücadele için şimdiden hazırlanmamız gerekmektedir. Bu hazırlığın bir yanı, faşist saldırılara karşı işçilerin öz savunmasının, öz savunma alanında işçilerin birleşik cephesini gerçekleştirme biçimlerinin propagandasını yapmak, küçük de olsa ilk örneklerini geliştirmektir.
+
+Bu alanda bir de teorik, askerlik alanına ilişkin bir görevimiz vardır. Çeşitli ülkelerde faşist saldırılara karşı öz savunmanın deneylerini, taktiklerini ve örgüt biçimlerini incelemek, bu incelemelerden sistematik sonuçlar çıkarmak ve böylece öz savunmayı en gelişmiş taktik ve teknikler düzeyinde örgütlemek.
+
+Bizlerin en temel görevlerinden birisi, işçi sınıfının bölünmüşlüğünü gidermek, işçilerin birleşik cephesini kurmaktır. Ancak şu soruyu sormak gerekiyor: Türkiye’nin bugünkü koşullarında işçilerin birleşik cephesi hangi biçim altında somutlanabilir? Çünkü bizde kitlesel işçi partileri yok.
+
+Bugün Türkiye’de sayıları birçok olan burjuva sosyalist ve küçük burjuva devrimcisi hareketler, hemen hepsi Marksizme ve işçi sınıfına inandıklarını söylediklerine göre, işçi sınıfının alt ve üst zümrelerinin çıkarlarını savunan partiler olarak ele alınabilirler. Bu bir ölçüye kadar gerçek duruma da tekabül edecektir. Çünkü daha ziyade reformist olanlar, sağ politika izleyenler işçi sınıfının üst zümreleri arasında, küçük burjuva devrimci eğilimlere, anarşizm benzeri eğilimlere sahip olanlar işçi sınıfının alt zümreleri arasında daha etkilidirler. Bu durumda işçilerin birleşik cephesinin somut politik biçimi: Sosyalistler arasında bir blok olabilir. Bu blok pratikte işçi sınıfının, sermayenin ve faşistlerin saldırılarına karşı birliğini sağlamanın politik ya da tepedeki biçimi olacaktır.
+
+Bu taktiğin başarı konusunda hayale kapılmamak gerekir. Gerek sağ, gerek “sol” sosyalistler, birbirleriyle ve bizimle ittifakı reddedeceklerdir. Ama bu reddedişin gerekçesi mücadelenin somut koşulları değil ideolojik gerekçeler olacaktır. Ve biz belli güce ulaşmadığımız sürece böyle bir ittifakın gerçekleşmesini ummak da hayal olur. Ama bizzat o güce ulaşabilmek için bu taktiğin propagandasını yapmak, bu taktiğin gerek işçi hareketini gerek devrimci hareketi birleştirdiğini, somut duruma uygun tek gerçekçi çıkış yolu olduğunu bıkmaksızın göstermek gerekmektedir. Böyle propaganda ve girişimler verimsiz kalmayacaktır. İşçiler ısrarlı propagandamızla ve denemeleriyle diğer sosyalistlerin kendilerini böldüğünü, felç ettiğini, sekter ya da oportünist politikalarla kendilerini silahsızlandırdığını, hiçbir somut çıkış yolu göstermediklerini anlamakta gecikmeyeceklerdir. Diğer sosyalistler böyle bir blok kurma önerimize gelirlerse ne ala, bu, işçilerin direncini arttıracak, bizim taktiklerimizin doğruluğunu kanıtlamış olacaktır. Gelmezlerse yine biz kazanırız. Onların sekterlikleri, oportünizmleri açığa çıkacaktır.
+
+Bir birleşik cephe içinde daha dar, asgari ve en acil görev olarak bir demokratik devrimi görenlerle programatik bir blok da kurabiliriz ve kurmaya çalışmalıyız. Böyle bir programatik ittifaka en yakın olanlar küçük burjuva devrimcileridir. Böyle bir ittifak, somutta işçi-köylü ittifakının politik ifadesi olur. Böyle bir programatik ittifak için koşullarımız: Bugünkü burjuva devlet cihazının parçalanarak, emekçilerin üzerinde yükselmeyen, bütünüyle kitlelerin teşebbüs, teşkilat ve kontrolündeki öz örgütlenmelere dayanan Paris Komünü tipi bir devlet, derebeylik kalıntılarının köylü komiteleri aracılığıyla devrimci bir şekilde tasfiyesi, işçi sınıfına tüm demokratik özgürlükler, büyük sermayenin, bankaların, dış ticaretin kamulaştırılması olabilir. Bu koşullardan daha geriye adım atılamaz.
+
+Bizim için özellikle önemli olan bir sorun da, IV. Enternasyonal programında yer alan kapitalist ülkeler için geliştirilmiş geçişsel talepleri, yukarıda özetlenen demokratik devrim programı ile ilişki içinde somutlamaktır.
+
+İşte, bugünkü Türkiye’de Devrimci Marksistlerin başlıca görevleri bunlardır. Burada çok genel bir kanava çizildi, bir binanın inşası için gerekli kazıklar çakıldı, ipler çekildi. Bundan sonra yapacağımız iş, bu genel kanavanın içini doldurmak, iskeleti etlendirmektir.
+
+25.11.1980, Türkiye
+
+Kamil Doğan
+
+(Yol dergisinin Mayıs 1981 tarihli 12-13 sayısında Kamil Doğan adıyla yayınlandı.)

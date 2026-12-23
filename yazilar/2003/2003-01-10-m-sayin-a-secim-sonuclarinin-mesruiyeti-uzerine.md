@@ -1,0 +1,61 @@
+---
+baslik: 'M. Sayın’a: Seçim Sonuçlarının Meşruiyeti Üzerine'
+yazar: Demir Küçükaydın
+tarih: '2003-01-10'
+kaynak: Yazarın dosyalarından, 10 Ocak 2003 (dosya tarihine göre)
+cilt: Yıllara Göre Yazılar 7 (2003)
+cilt_doi: 10.5281/zenodo.24441844
+lisans: CC0-1.0
+---
+
+# M. Sayın’a: Seçim Sonuçlarının Meşruiyeti Üzerine
+
+Seçim sonuçlarının meşruiyeti üzerine
+
+Osman Öcalan’ın seçim sonuçlarının meşru olmadığını söylemesi üzerine itirazlar oldu. İtirazın mahiyeti daha ziyade kendilerinin kurduğu tuzağa düşen zevata da aynı şeyi söyleme hakkını vermemeye dayanıyor. Zira bu seçim sonuçlarının ortaya çıkardığı iki partili parlamento “kemalizmle sorunları olan” bir hükümeti iş başına getirmek zorunda. Sadece Kemalizmle sorunları yok oluşacak hükümetin, şimdiye değin egemen olan tekelci sermaye kesimiyle de ciddi sorunları var. Dolaysıyla bugüne kadar egemen olanlara bu çatışmada meşruiyet argümanıyla destek olmamak gerekir.
+
+Durum acaba böyle midir? “Bu seçimler meşru değildir” denildiğinde oligarşi bundan yararlanabilir mi? Bir anlamda evet denilebilir. Hükümeti oligarşinin çizgisine gelmesi için sıkıştırmak açısından böyle bir olanağı verir görünüyor bu argüman. Ama meseleyi sadece “meşrudur ya da değildir” noktasından çıkarıp “neden” sorusunu sorarak ilerlediğimizde farklı bir durumun ortaya çıktığını görmek de mümkün olur.
+
+Diğer yandan siyasal bir sonuca göre nesnel bir durumun tesbitine gitmeye kalkışmak sağlıklı bir akıl yürütme biçimi olamaz. Zaten neden sorusunu sorduğumuzda siyasal sonuçtan meselenin özüne ilerleyebilme olanağını da elde ettiğimizi görürüz.
+
+Her sistemde yasallıkla meşruiyet arasında her zaman örtüşme olmaz. Ama her sistem kendisini sürekli kılabilmek için mümkün olduğunda bir meşruiyet zemini de arar. Yasallığını bu zemin üzerinde kurmaya çalışır. Bunu bulamayan sistemler kendilerini sürekli kılma olanağını bulamazlar; İdeolojik ve siyasal hegemonya kurumaz ve sistemi ayakta tutmanın tek aracı şiddet olur. Bu noktaya sürüklenin bir sistem de kendi elindeki şiddet araçlarını da zamanla elde tutamadığını görür. Zira her sistemin çimentosunu ideolojik ve siyasal hegemonyanın oluşturduğunu söylemek yanlış olmayacaktır.
+
+Azınlık egemenliğine dayanan bir sistemin yaşamasının iki öğesi olduğu bilinen gerçektir. Şiddet ve ideolojik hegemonya. Milyonlara karşı oluşturulan baskı aygıtlarının ayakta kalabilmesinin, onlardan daha kuvvetli karşı şiddet araçlarının oluşmasını engelleyen esas olarak ideolojik hegemonyadır. İdeolojik hegemonyadır ki, baskı ve zulüm altında yaşamalarına rağmen, milyonların egemenler karşısında birleşip daha güçlü bir şiddet aracı yaratmalarını ve egemenlerin elindeki şiddet kurumlarını parçalamalarını engeller. Her azınlık egemenliği altında bu mekanizme vardır.
+
+Zaman zaman bu ideolojik hegemonya kırılır. Bunun kırıldığı momentlerde hızla bir karşı şiddetin ortaya çıkması durumunda sistem yıkılışa gider. Ya da buna fırsat vermeden hızla atağa geçen eski sistem yeni bir konsensus/ideolojik hegemonya çerçevesi oluşturmak üzere isyancıları bastırır ve sistemi yeniden üretir.
+
+Meşruiyet dediğimiz kavramda ifadesini işte bu sistemin oluşturduğu konsensusta bulur. Herkesin şöyle ya da böyle ortakça benimsediği değerler, ilişkiler belli bir momentteki konsensüsü oluşturur. Bu değerlere dayalı duruş da meşruiyeti sağlar. Bu duruşa uygun yasallık oldukça o yassalığın meşruiyetinden söz edilir.
+
+Elbette azınlık egemenliğinin hüküm sürdüğü sistemlerde ortak değerlerin tümüyle çakışması olanaklı değildir. Bir başka bakış açısından sistemin çatlakları, onun yok oluşuna neden olacak olan böyle çelişkiler ideolojik hegemonya çerçevesinde uyumlulaştırılır, benimsenir hale getirilirler ve hatta bir değer olarak topluma yeniden sunulurlar. Özel mülkiyet temeli böyle bir olguyu oluşturur. Özel mülkiyetin özü en geniş insan yığınlarının çıkarlarıyla çatışmasına rağmen, başka kalkış noktalarından gelinerek, özel mülkiyet tüm toplum nazarında kutsal bir değer olarak benimsenebilir. Aynısı tüm baskı araçları, vergi sistemi için de söylenebilir. Artı değer sömürüsü de böyle bir özellik taşır.
+
+Ama böyle benimsettirilmiş olan “değerlerin” doğasında yatan çelişki belli durumlarda öylesine bir şiddetlenir ki, değer olmaya devam etmelerine rağmen meşruiyet çerçevesini zorlamaya ve egemen sınıfı durumu koruyabilmek için yasallığını meşruiyetin sınırlarının dışına taşımaya zorlar. İşte bu noktada sistemin yasallığıyla meşruiyeti sorunu tartışma gündemine girer.
+
+TC, Türklerin geç milletleşmesine tekabül eden ve feodal Osmanlı mirası üzerinde anti-şeriat, anti-kürt (tüm diğer milliyetleri de kapsamak üzere) ve anti-komünist temellerde yarattığı gerginlikler nedeniyle sağlam bir konsensüs oluşturma şansına sahip olamadı. Bu nedenle de ideolojik hegemonya zayıf kalırken açık şiddetin kullanımı sistemin temel karakteristiğini oluşturdu. 12 Eylül darbesinin ardından ortaya çıkan özellikle anti-şeirat ve anti-kürt tedbirler sistemin öyle ya da böyle genel kabul gören değerleriyle şiddetli bir çatışma içine düştü. Modern dünya ile kurduğu ilişkiler nedeniyle benimsediğini ilan etmek zorunda kaldığı “değerler” bu çelişkiyi akıl almaz ölçülere ulaştırdı. Benimsenen değerler arasında yer alan “demokrasi” genel oy hakkını sistemin başının en büyük derdi haline getirdi. Şeriatçılar ve Kürtler (elbette bunun diğer muhalefet türleri de izleyebilirdi) genel oy hakkına rağmen parlamento dışında tutulmadığı takdirde sistem parlamenter örtüsünü atmakla yüz yüze gelecekti. Sistem tarihinde gerekli gördüğü durumlarda bunu yapmaktan geri kalmamıştı. Ancak yaşanan ilişkiler bu örtüyü atmadan ilerlemeyi zorlamaktaydı ve bunun yolu da %10 gibi yüksek bir barajda bulundu. Yaratılan yasallık aslında genel oy ve hakkaniyetli temsil haklarına açıktan zıttı. Bu yolla en zıt iki %10’lük kitle parlamento dışı tutulacak ve istikrarlı hükümetler sayesinde parlamenter örtü korunmaya devam edilecekti. %20’nin dışta tutulması oligarşiye fazla endişe vermiyordu. Bunların yaratacağı sıkıntı şiddet yoluyla aşılabilir ve belli düzeydeki bir konsensüs korunmaya devam edilebilirdi. Kürtlerin barajın arkasında kalmasına karşın şeriat ideolojisi ardında belli bir sermaye gurubunu temsil eden islamcılar karşısında bunun bir anlamı kalmadı. Artık baraj sadece kürtlere karşı ve istikrarlı hükümet üretmenin formülü olarak topluma emdiriliyordu. (Bu arada devletin kurucu partisinin ayakları da baraja takılarak, hesaplanandan başka bir %20 temsil hakkından yoksun hale geldi) İslamcı hareketin yarattığı arazlar “balans ayarı “olarak ifade edilen girişimlerle belli düzeylerde izale edilmeye çalışıldı. Genel oy ve temsil hakkının var olan durumla çelişkisi, bilinmesine rağmen, bu noktada yeterli şiddette görülmedi.
+
+Bunun şiddetinin görülebilmesi için 3 Kasım seçimlerinin olması gerekiyordu. Seçim sonuçları oligarşinin ihtiyaçlarının tamamen dışında şekillenmişti. Kürtler ve şeriatçı akımın çekirdeği yine temsil dışında tutulabilmişti ama bu kez, seçime katılmayanlar da dahil olmak üzere toplumun %57’si temsil edilemez duruma gelmişti. Hem de istikrarı tek başına hükümet kuracak olan AKP sağlayacaktı. İşte bu noktada meşruiyetle, yasallık arasındaki büyük çelişki de herkes için ayan beyan hale geldi. Toplumun çok önemli bir kesimi oligarşinin ideolojik hegemonya alanının dışına çıkması sonucu oligarşi kazdığı kuyuya kendisi düşmüş oldu.
+
+Genel oy ve temsil hakkının ortak bir değer olarak benimsendiği yerde toplumun %57’sinin dışta bırakan bir işleyişin ortak kabulle, kendi mantığı içindeki hakkaniyet duygusuyla, yani meşruiyetle uzak yakın bir ilişkisinin olduğunu söylemek olanaklı olabilir mi?
+
+Elbette oyun herkes için aynı ölçüde geçerli ortak kurallara göre oynanmıştır. Varolan oyun kuralı yani yasa herkese aynıyla uygulanmıştır. Bu noktada hakkaniyet korunmuştur. Yasanın kullanılışında (küçük hileler dışında) bir sorun yoktur. Ama sorun azınlık olan guruplara temsil hakkını yasaklayan yasanın kendisindedir. Toplumun %57’sini oluşturan değişik azınlık gurupların temsilini ortadan kaldıran bir yasayı meşru ilan edebilmek için insan matığının epeyce zorlanması gerekir. Ve elbette bunun bir mantık sorunu değil, bu durumla muhatap olan insanların verecekleri bir karar olduğunu akılda tutmak gerekir.
+
+Temsil hakkını elde etmiş olanların hallerinden memnun olduğunu varsayarak, kalan %57’nin yani çoğunluğun bu duruma ne dediğini sormak gerekmektedir. Onların da bunu hakkaniyetli bir durum olarak tanıdıkları koşulda var olan yasanın çoğunluk açısından meşruiyetinden (bu kavramın taşır göründüğü pozitif anlama gölge düşürdüğünü gözardı etmeden) söz etmek mümkün olur. Ama çağdaş demokrasinin kazandığı özelliklerden biri olarak da azınlıkların temsili açısından yine meşru olarak benimsenmeyecek bir durum geride kalabilir.
+
+Şimdi iki açıdan da gayrı meşru bir durum olduğunu söylemek yanlış değildir. Çoğunluğun siyasal sistemin biçimini belirleme hakkı olarak demokrasi, şekli olarak da, kendi içinde uzlaşmazlık durumundadır.
+
+Çağdaş değerler açısından azınlıklara hiçbir hak tanımamakla bir başka çelişki içindedir.
+
+O halde nesine meşru diyeceğiz bu seçimin?
+
+Peki bu durum seçim öncesinde de bilinen bir gerçek değil miydi? O zaman bunu bilenler olarak biz ne diye böyle gayrı meşru bir oyuna katıldık?
+
+Katıldık, oyunu bozmak için. Oyunun gayrı meşru olması her durumda o oyuna katılmamayı bize emretmez. Değişik düzeylerdeki gayri meşrulukları Cumhuriyetin kuruluşundan beri yaşamaktayız. Bu sistemin temel bir özelliği. Ve ilaveten, değişik düzeylerdeki gayri meşruluklar, azınlık egemenliğini sağlamak için dünyanın her yerinde uygulanmakta ve ilerici güçler de sürekli bunlarla mücadele etmektedirler. Oyunu katılmayıp dışarıdan bozma olanağımızın olduğu durumda elbette ki, öyle yapar ve hakkaniyetli bir ilişkinin kurulmasını sağlarız. Ama bunun bir devrime ya da ciddi bir toplumsal altüst oluşa tekabül ettiğini de biliriz. Bu gücü kendimizde görmediğimiz durumda oyunu oyunun içinden bozmaya çalışmanın yanlış olan bir yanı yoktur. Öylesine kritik momentlerde bulunulabilir ki, küçük güçlerin tutumu bu eşikte ne tarafa gidileceğini tayin edecek bir mahiyet kazanır. Böyle bir momentte oyunun dışında kalınarak durumun değişmesine yol açmak mümkün olabilir.
+
+Eğer böylesine kritik bir dengeye ulaşıldığı 3 Kasım seçimleri için kanıtlanabilirse, oyuna katılmamanın gerekçeleri de bunun içinde bulunabilir. Ancak bu sorunun yanıtı da kendiliğinden ortadadır. Pasif bir boykota giriştiğimizde AKP ve CHP oylarının oranlarının şu ya da bu biçimde değişmesine ve muhtemelen ek olarak da DYP’nin parlamentoda temsil hakkı kazanmasına ( katılım oranının biraz düşmesi DYP’nin %9.55’den 10 çıkmasını sağlar) yardımcı olmuş olurduk.
+
+Aktif bir boykotu ise düşünemiyorum. Bu Türk sosyalistleri için gerçekleştirilmesi olanaksız bir iş olarak görünürken, ulusal hareket açısından da tüm startejisini bir yana koymak anlamına gelirdi. Barış yerine yeniden savaş. Herhalde böyle bir akıl vermiyoruz.
+
+Oligarşinin de bir biçimde yararlanabileceği bir sonuçlar üretebilir diye bütün bu gerçeklikleri bir yana koymak olanaklı değil. Bu noktada mesele, iddiadan vazgeçmek değil, bu iddianın sonuçlarından oligarşinin istediği gibi yararlanmasına olanak tanımadan yeni bir durumun yaratılması için mücadele etmek olara karşımıza çıkar. Burada da yapılacak iş, parlamentoda temsil hakkı edinememiş yığınların bilincinin bilenmesi ve AKP hükümetini elinde bulunan çoğunluğu bu statükoyu değiştirmek üzere meşruiyete dayalı bir seçim sistemi oluşturmasını ve parlamentonun en kısa zamanda bu sisteme göre şekillenmesini zorlamak olmalıdır. Şayet oligarşi de bu hükümetten kurtulmak için böyle bir yolu benimseyecekse bunun bize ne zararı var?
+
+Zararı olacak durum, oligarşinin hükümet üzerinde bizlerin hiç etkisi olmadan bu gayri meşruiyet durumunu kullanarak baskı yaratması ve onu orada tutarken satın alması olabilir. Bizim karşı çıkacağımız ancak bu olabilir.
+
+Onun için oluşan durumun gayri meşru olduğunu ve hakkaniyetli bir sistemle değiştirilmesi gerektiğini propaganda etmeye devam etmeliyiz;Azınlığın oylarıyla çoğunluk haklarının kullanılmasını benimseyen bir halkın kendisini ebedi köleliğe mahkum ettiğini bilerek, bu bilincin tersine çevrilmesi için elden gelen her şeyi yapmak gerekir.

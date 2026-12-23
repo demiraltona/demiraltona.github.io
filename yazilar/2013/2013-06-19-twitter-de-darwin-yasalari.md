@@ -1,0 +1,13 @@
+---
+baslik: Twitter’de Darwin Yasaları
+yazar: Demir Küçükaydın
+tarih: '2013-06-19'
+kaynak: Yazarın dosyalarından, 19 Haziran 2013 (dosya tarihine göre)
+cilt: Yıllara Göre Yazılar 17 (2013)
+cilt_doi: 10.5281/zenodo.24494361
+lisans: CC0-1.0
+---
+
+# Twitter’de Darwin Yasaları
+
+Twitter’de Darwin Yasaları İktidar Twitter’i kontrol etmeye hazırlanıyor. Yani neyin yararlı neyin zararlı olduğua yine iktidarlar ve oralardaki memurlar karar verecek. Buna karşı mücadele içinbir tek program vardır. Her türlü yasak ve kontrolün yasaklanması; tüm haberleşme ve medya araçlarının (TV’ler, Radyolar, Gazeteler vs.) devletin ve sermayenin kontrolünden alınarak tüm örgütler ve nüfus içindeki bölünmelere göre, aldıkları oy oranları veya nüfus içindeki oranlarına göre dağıtılması ve gerçek durumdan sapmaları önlemek için bunun düzenli aralıklarla tekrarlanması1. Böyle bir sistemde, yasaklara bahane edilen çocuk pornosu yaşayabilir ne de kitle imha silahlarının nasıl yapılacağına dair tarifnameler. Bugünkü bütün kontrol ve manipülasyon Twitter sosyal medya araçlarının gerçek işleyiş yasalarının incelenmesini ciddi şekilde engellemekle birlikte, yine de belli bir mekanizmenin varlığı hissedilmektedir. Bugünkü müdahaleler, kimi hayvan ve bitki ırklarına üstünlük sağlamak üzere yaptıkları suni seçmelere benzemektedirler. Ancak suni seçmeler bile Darwin’in yasalarına göre işler ve onu doğrular. Sadece ortaya çıkan türler ve özellikler doğal seçimden farklıdır. Örneğin a veya b sanatçısı, veya sporcu veya politikacı çok meşhur olduğu, mafazin basınında çok yer verilip çok tutulduğu için binlerce kişi tarafından izlenebilmektedir. Eğer böyle mafazin basını ve reklamlar olmasa, bütün yayın devletin ve sermayenin kontrolü dışında olsa, bu gibi insanların suni şişkinlikleri olmazdı. Bütün unları göz önüne getirerek yine de bazı eğilimler gözlenebilir. Twitterde herhgi bir Twitin, Twitçinin veya Hashtag’ın yayılışı neredeyse Darwin yasaları ile paralellik içinde gelişmektedir. Yeni koşullara uygun, ruh halini, duygu ve düşünceleri yansıtan twitlerin hızla yayılma ve twitçi veya hasagların hızla izlenme oranları yükselmektedir. Ancak, bu yayılmanın olabilmesi için belli bir kritik kütlenin aşılması gibi bir sorun da görülmektedir. Nice son derece zekice yazılmış, var olan eğilimlerin parlak bir ifadesi olan nice Twit sırf belli bir çevrenin dışına çıkamadığı veya belli bir kritik kütleyi aşamadığı için hızla yok olup gitmekte veya “marjinal” kalabilmektedir. Ancak buna rağmen, özellikle eylem anlarında, zamana uygun, somut bir çözüm öneren twitler hızla, adeta geometrik diziyle artarak yayılmaktadır. Ama aynı zamanda bir doğal seleksiyon da vardır. Her yeni konu bir tür mutasyon
