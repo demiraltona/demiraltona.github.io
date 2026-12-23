@@ -152,7 +152,7 @@ Hemen görüleceği gibi, şema, ne mantıkî bir silsile izler, ne de organik b
 
 VP Programının şemasına gelince:
 
-![](media/file0.png)
+![VP Programının şeması](media/file0.png)
 
 Hemen görüleceği gibi, Program Şeması, bir çözümlemeye dayanmakta ve organik bir bütünlük göstermektedir. «Hürriyet» başlıklı birinci bölümde, genel olarak toplum üstyapısına ama özel olarak nasıl bir devlet cihazı örgütleneceğine ilişkin talepler yer almaktadır. İktisadiyat bölümünde, adı üstünde toplumun ekonomik ilişkilerinin nasıl düzenleneceği somutlaştırılmaktadır. Ayrıca her talep, diğerleriyle ilişki ve bütünlük içindedir.
 

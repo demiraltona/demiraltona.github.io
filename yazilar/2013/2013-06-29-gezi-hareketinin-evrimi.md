@@ -20,7 +20,7 @@ Bir ilk bilanço taslağı çıkarmanın zamanıdır.
 
 Hareketin patlamasıyla birlikte, bütün büyük devrimci kabarışlarda olduğu gibi, on yılların on günlerde aşıldığı zamanlar gelmişti. Devrimi eğitecek kimse yoktu ama devrim kitleleri hızla eğitiyordu. Şu bir ayda kat edilen yol, son otuz yılda kat edileni, kat be kat aşar.
 
-Hareket kendiliğinden ilk patlayışında her türlü örgütlenmeden yoksundu. Muazzam bir kitlesellik gösteriyordu ama ne bir bayrağı[1](parolası, programı, ne örgütlendiği biçimler vardı. Bu bir ayda hızla hem örgüt biçimlerini hem de bayrağını (programını) ve örgütlenmesini ve biçimlerini hızla geliştirdi.)
+Hareket kendiliğinden ilk patlayışında her türlü örgütlenmeden yoksundu. Muazzam bir kitlesellik gösteriyordu ama ne bir bayrağı[1] (parolası, programı, ne örgütlendiği biçimler vardı. Bu bir ayda hızla hem örgüt biçimlerini hem de bayrağını (programını) ve örgütlenmesini ve biçimlerini hızla geliştirdi.)
 
 Örgütlenmesinden ve biçimlerinden başlayalım.
 
